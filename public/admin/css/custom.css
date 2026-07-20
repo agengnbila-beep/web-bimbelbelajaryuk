@@ -1,0 +1,153 @@
+.custom-brand {
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    text-align: center;
+    padding: 22px 10px 10px 10px;
+    color: #f4f4f4;
+    opacity: 0.75;
+    transition: 0.3s ease;
+}
+
+.custom-brand:hover {
+    opacity: 1;
+    transform: scale(1.02);
+}
+
+/* Sidebar Ungu Elegant */
+.bg-gradient-primary {
+    background-color: #6a5acd !important;
+    background-image: linear-gradient(
+        180deg,
+        #6a5acd 10%,
+        #5e54a5 100%
+    ) !important;
+    background-size: cover;
+}
+
+/* Highlight active menu agar lebih terlihat */
+.sidebar .nav-item.active .nav-link {
+    color: #ffffff !important;
+    font-weight: 600;
+    background-color: rgba(255, 255, 255, 0.15) !important;
+    border-radius: 6px;
+}
+
+/* Hover efek cantik */
+.sidebar .nav-item .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.12) !important;
+    border-radius: 6px;
+}
+
+/* Divider garis lembut */
+.sidebar hr.sidebar-divider {
+    border-color: rgba(255, 255, 255, 0.25) !important;
+}
+
+/* Judul menu (KELAS, DATA, LAPORAN) */
+.sidebar-heading {
+    color: #e8e6ff !important;
+    letter-spacing: 0.5px;
+}
+
+/* PRIMARY THEME: UNGU ELEGANT */
+.btn-primary,
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+    background-color: #6a5acd !important;
+    border-color: #6a5acd !important;
+}
+
+.text-primary {
+    color: #6a5acd !important;
+}
+
+.border-left-primary {
+    border-left: 0.25rem solid #6a5acd !important;
+}
+
+.bg-primary {
+    background-color: #6a5acd !important;
+}
+
+/* icon / teks di card primary */
+.border-left-primary .card-body i,
+.border-left-primary .card-body .text-xs {
+    color: #6a5acd !important;
+}
+
+.navbar-search .btn-primary {
+    background-color: #6a5acd !important;
+    border-color: #6a5acd !important;
+}
+
+.border-left-info {
+    border-left: 0.25rem solid #a78bfa !important; /* ungu muda */
+}
+
+.border-left-info .card-body i,
+.border-left-info .card-body .text-xs {
+    color: #a78bfa !important;
+}
+
+.badge-primary,
+.page-item.active .page-link {
+    background-color: #6a5acd !important;
+    border-color: #6a5acd !important;
+}
+
+/* Header dropdown (NOTIFIKASI, PESAN TERBARU) pakai ungu */
+.dropdown-list .dropdown-header {
+    background-color: #6a5acd !important;
+    border-color: #6a5acd !important;
+    color: #ffffff !important;
+}
+
+/* Icon bulat di dalam notif */
+.dropdown-list .icon-circle.bg-primary {
+    background-color: #6a5acd !important;
+}
+
+.dropdown-list .icon-circle.bg-success {
+    background-color: #27ae60 !important; /* biar hijau-nya lebih cakep */
+}
+
+/* Dropdown User — tampilan lebih modern */
+.user-dropdown {
+    border-radius: 10px !important;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+/* Item di dropdown */
+.user-dropdown .dropdown-item {
+    font-size: 14px;
+    padding: 10px 18px;
+    transition: 0.2s ease;
+    color: #4b4b4b !important;
+}
+
+.user-dropdown .dropdown-item i {
+    color: #6a5acd !important; /* ungu elegan */
+}
+
+/* Hover effect */
+.user-dropdown .dropdown-item:hover {
+    background-color: rgba(106, 90, 205, 0.12) !important;
+    color: #6a5acd !important;
+}
+
+.user-dropdown .dropdown-item:hover i {
+    color: #6a5acd !important;
+}
+
+/* Logout warna merah */
+.user-dropdown .dropdown-item.text-danger,
+.user-dropdown .dropdown-item.text-danger i {
+    color: #e74a3b !important;
+}
+
+.user-dropdown .dropdown-item.text-danger:hover {
+    background-color: rgba(231, 74, 59, 0.15) !important;
+}
